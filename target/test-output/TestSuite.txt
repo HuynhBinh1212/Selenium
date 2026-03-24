@@ -1,0 +1,29 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 61.11 s <<< FAILURE! -- in TestSuite
+runner.RunCucumberLoginTests.runScenario["Create fail New Foreign Currency Transaction", "Login Page"](1) -- Time elapsed: 16.03 s <<< FAILURE!
+java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:97)
+	at keywords.WebUI.setText(WebUI.java:152)
+	at pageobject.LoginPO.setInputUsername(LoginPO.java:22)
+	at stepDefinitions.CommonStep.userGoOnTheBVBankLoginPageAndInsertUsernameEmpty(CommonStep.java:147)
+	at ✽.User go on the BVBank login page and insert username empty(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:13)
+
+runner.RunCucumberLoginTests.runScenario["Create fail New Foreign Currency Transactions", "Login Page"](2) -- Time elapsed: 20.51 s <<< FAILURE!
+java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:97)
+	at keywords.WebUI.setText(WebUI.java:152)
+	at pageobject.LoginPO.setInputPassword(LoginPO.java:30)
+	at stepDefinitions.CommonStep.userGoOnTheBVBankLoginPageAndInsertPasswordEmpty(CommonStep.java:168)
+	at ✽.User go on the BVBank login page and insert password empty(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:21)
+
+runner.RunCucumberLoginTests.runScenario["Create successful New Foreign Currency Transaction", "Login Page"](3) -- Time elapsed: 57.32 s <<< FAILURE!
+java.lang.AssertionError: Timeout waiting for the element Visible. By.xpath: //h1[contains(text(),'Tỷ giá mua bán giữa ĐVKD - Hội sở')]
+	at org.testng.Assert.fail(Assert.java:111)
+	at keywords.WebUI.waitForElementVisible(WebUI.java:209)
+	at keywords.WebUI.getElementText(WebUI.java:176)
+	at pageobject.MenuPO.getTitleH1(MenuPO.java:30)
+	at stepDefinitions.CommonStep.userShouldBeLoggedInSuccessfullyToTheBVBankPortal(CommonStep.java:85)
+	at ✽.User should be logged in successfully to the BVBank portal(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:10)
+

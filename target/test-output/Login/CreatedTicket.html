@@ -1,0 +1,135 @@
+<html>
+<head>
+<title>TestNG:  CreatedTicket</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>CreatedTicket</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/3/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Oct 16 18:09:31 ICT 2025</td>
+</tr>
+<tr><td>Total time:</td><td>59 seconds (59377 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='runner.RunCucumberLoginTests.runScenario()'><b>runScenario</b><br>Test class: runner.RunCucumberLoginTests<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create fail New Foreign Currency Transaction", "Login Page"</td>
+<td><div><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:97)
+	at keywords.WebUI.setText(WebUI.java:152)
+	at pageobject.LoginPO.setInputUsername(LoginPO.java:22)
+	at stepDefinitions.CommonStep.userGoOnTheBVBankLoginPageAndInsertUsernameEmpty(CommonStep.java:147)
+	at ✽.User go on the BVBank login page and insert username empty(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:13)
+</pre></div><a href='#' onClick='toggleBox("stack-trace409995122", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace409995122'><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:97)
+	at keywords.WebUI.setText(WebUI.java:152)
+	at pageobject.LoginPO.setInputUsername(LoginPO.java:22)
+	at stepDefinitions.CommonStep.userGoOnTheBVBankLoginPageAndInsertUsernameEmpty(CommonStep.java:147)
+	at ✽.User go on the BVBank login page and insert username empty(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:13)
+</pre></div></td>
+<td>15</td>
+<td>runner.RunCucumberLoginTests@99407c2</td></tr>
+<tr>
+<td title='runner.RunCucumberLoginTests.runScenario()'><b>runScenario</b><br>Test class: runner.RunCucumberLoginTests<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create fail New Foreign Currency Transactions", "Login Page"</td>
+<td><div><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:97)
+	at keywords.WebUI.setText(WebUI.java:152)
+	at pageobject.LoginPO.setInputPassword(LoginPO.java:30)
+	at stepDefinitions.CommonStep.userGoOnTheBVBankLoginPageAndInsertPasswordEmpty(CommonStep.java:168)
+	at ✽.User go on the BVBank login page and insert password empty(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:21)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2089048064", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2089048064'><pre>java.lang.IllegalArgumentException: Keys to send should be a not null CharSequence
+	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:97)
+	at keywords.WebUI.setText(WebUI.java:152)
+	at pageobject.LoginPO.setInputPassword(LoginPO.java:30)
+	at stepDefinitions.CommonStep.userGoOnTheBVBankLoginPageAndInsertPasswordEmpty(CommonStep.java:168)
+	at ✽.User go on the BVBank login page and insert password empty(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:21)
+</pre></div></td>
+<td>20</td>
+<td>runner.RunCucumberLoginTests@99407c2</td></tr>
+<tr>
+<td title='runner.RunCucumberLoginTests.runScenario()'><b>runScenario</b><br>Test class: runner.RunCucumberLoginTests<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Create successful New Foreign Currency Transaction", "Login Page"</td>
+<td><div><pre>java.lang.AssertionError: Timeout waiting for the element Visible. By.xpath: //h1[contains(text(),&apos;Tỷ giá mua bán giữa ĐVKD - Hội sở&apos;)]
+	at keywords.WebUI.waitForElementVisible(WebUI.java:209)
+	at keywords.WebUI.getElementText(WebUI.java:176)
+	at pageobject.MenuPO.getTitleH1(MenuPO.java:30)
+	at stepDefinitions.CommonStep.userShouldBeLoggedInSuccessfullyToTheBVBankPortal(CommonStep.java:85)
+	at ✽.User should be logged in successfully to the BVBank portal(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:10)
+... Removed 1 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace86363163", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace86363163'><pre>java.lang.AssertionError: Timeout waiting for the element Visible. By.xpath: //h1[contains(text(),&apos;Tỷ giá mua bán giữa ĐVKD - Hội sở&apos;)]
+	at org.testng.Assert.fail(Assert.java:111)
+	at keywords.WebUI.waitForElementVisible(WebUI.java:209)
+	at keywords.WebUI.getElementText(WebUI.java:176)
+	at pageobject.MenuPO.getTitleH1(MenuPO.java:30)
+	at stepDefinitions.CommonStep.userShouldBeLoggedInSuccessfullyToTheBVBankPortal(CommonStep.java:85)
+	at ✽.User should be logged in successfully to the BVBank portal(file:///D:/Binhht/Project/Selenium/src/test/resources/features/LoginPage.feature:10)
+</pre></div></td>
+<td>57</td>
+<td>runner.RunCucumberLoginTests@99407c2</td></tr>
+</table><p>
+</body>
+</html>
